@@ -21,8 +21,9 @@ export default function Navbar() {
       <header className="sticky top-0 z-40 bg-white/80 backdrop-blur border-b">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <Link href="/" className="text-xl font-bold">
-            YourAgency
+            Webuilt
           </Link>
+
 
           {/* Desktop Nav */}
           <nav className="hidden md:flex gap-8 font-medium">
@@ -78,9 +79,9 @@ export default function Navbar() {
             <div className="mt-10">
 
               <Link
-  href="/#contact"
-  onClick={() => setOpen(false)}
-  className="
+                href="/#contact"
+                onClick={() => setOpen(false)}
+                className="
     block text-center
     bg-brand text-white
     py-4 rounded-xl
@@ -89,9 +90,9 @@ export default function Navbar() {
     hover:bg-brandDark
     transition
   "
->
-  Get Free Consultation
-</Link>
+              >
+                Get Free Consultation
+              </Link>
 
 
             </div>

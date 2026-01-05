@@ -1,30 +1,20 @@
 export default function sitemap() {
-  const baseUrl = "https://yourdomain.com";
-
   return [
     {
-      url: `${baseUrl}/`,
+      url: "https://webuilt.vercel.app",
       lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
     },
     {
-      url: `${baseUrl}/services`,
+      url: "https://webuilt.vercel.app/services",
       lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
     },
     {
-      url: `${baseUrl}/blog`,
+      url: "https://webuilt.vercel.app/blog",
       lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
     },
     {
-      url: `${baseUrl}/case-studies`,
+      url: "https://webuilt.vercel.app/case-studies",
       lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.8,
     },
   ];
 }

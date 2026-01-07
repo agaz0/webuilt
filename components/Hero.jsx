@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Hero() {
   return (
     <section className="relative bg-gradient-to-br from-blue-50 via-white to-white">
@@ -41,6 +43,7 @@ export default function Hero() {
           >
             Get Free Consultation
           </a>
+      
 
           {/* Secondary CTA */}
           <a
@@ -60,6 +63,9 @@ export default function Hero() {
           >
             View Work
           </a>
+
+
+
 
         </div>
       </div>
